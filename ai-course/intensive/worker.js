@@ -2,6 +2,7 @@
 // Переменные (Cloudflare → Settings → Variables and Secrets):
 //   BOT_TOKEN — токен от @BotFather (тип Secret), ADMIN_ID — твой id от @userinfobot.
 // Путь клиентки: /start → «Отправить номер» → выбор услуги → заявка приходит тебе.
+// Подключение: открой адрес бота (…workers.dev) в браузере — он сам подключится к Telegram.
 
 const SERVICES = ["Маникюр", "Педикюр", "Покрытие"];   // ← свои услуги
 const TEXTS = {
@@ -15,7 +16,15 @@ const TEXTS = {
 
 export default {
   async fetch(request, env) {
-    if (request.method !== "POST") return new Response("Бот работает ✅");
+    // Открыла адрес бота в браузере → бот сам подключается к Telegram (вебхук)
+    if (request.method !== "POST") {
+      const url = new URL(request.url).origin;
+      const r = await fetch(`https://api.telegram.org/bot${env.BOT_TOKEN}/setWebhook?url=${encodeURIComponent(url)}`);
+      const ok = (await r.json()).ok;
+      return new Response(ok ? "Бот подключён ✅ Открой его в Telegram и нажми Старт"
+                             : "Не получилось 😔 Проверь BOT_TOKEN в Settings → Variables",
+        { headers: { "content-type": "text/plain; charset=utf-8" } });
+    }
     const update = await request.json();
     const tg = (method, body) => fetch(`https://api.telegram.org/bot${env.BOT_TOKEN}/${method}`, {
       method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body),
