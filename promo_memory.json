@@ -355,7 +355,7 @@
       "reason": "не та аудитория — Gemini недоступен (ClientError)."
     },
     "@veronika_groupchat": {
-      "date": "2026-11-11",
+      "date": "2026-11-29",
       "reason": "не та аудитория — Gemini недоступен (ClientError)."
     },
     "@english_russiangroup": {
@@ -543,7 +543,7 @@
       "reason": "не та аудитория — Gemini недоступен (ClientError)."
     },
     "@kozlovreborn": {
-      "date": "2026-11-11",
+      "date": "2026-11-29",
       "reason": "не та аудитория — Gemini недоступен (ClientError)."
     },
     "@zdorovoe_telo_mama": {
@@ -584,6 +584,10 @@
     },
     "@chat_dubai_russian": {
       "date": "2026-11-26",
+      "reason": "не та аудитория — Gemini недоступен (ClientError)."
+    },
+    "@english_chatting_ciub": {
+      "date": "2026-11-29",
       "reason": "не та аудитория — Gemini недоступен (ClientError)."
     }
   },
