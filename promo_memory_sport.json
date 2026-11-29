@@ -307,15 +307,15 @@
       "reason": "Gemini: unclear — В описании чата и закрепленном сообщении нет информации о том, разрешен ли самопиар или реклама сторонних проектов."
     },
     "@sestryu": {
-      "date": "2026-11-15",
+      "date": "2026-11-29",
       "reason": "не та аудитория — Gemini недоступен (ClientError)."
     },
     "@chat_religion_2021_3": {
-      "date": "2026-11-15",
+      "date": "2026-11-29",
       "reason": "не та аудитория — Gemini недоступен (ClientError)."
     },
     "@chat_sestryvolgodonsk": {
-      "date": "2026-11-15",
+      "date": "2026-11-29",
       "reason": "не та аудитория — Gemini недоступен (ClientError)."
     },
     "@mamavturciyi": {
@@ -584,6 +584,10 @@
     },
     "@chat_dubai_russian": {
       "date": "2026-11-26",
+      "reason": "не та аудитория — Gemini недоступен (ClientError)."
+    },
+    "@english_chatting_ciub": {
+      "date": "2026-11-29",
       "reason": "не та аудитория — Gemini недоступен (ClientError)."
     }
   },
