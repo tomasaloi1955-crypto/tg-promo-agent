@@ -65,6 +65,8 @@ def candidates() -> list[str]:
 def resolve() -> dict:
     me = call("getMe")
     print(f"Бот: @{me['username']}")
+    if env("BOT_USERNAME").lower() == "auto":      # ссылки на этого же бота
+        os.environ["BOT_USERNAME"] = me["username"]
     query = norm(env("CHANNEL"))
     ok = []
     for c in candidates():
@@ -92,6 +94,7 @@ def render(p: dict, bot: str) -> str:
 
 
 def main() -> None:
+    chat = resolve()
     bot = env("BOT_USERNAME").lstrip("@")
     only = {x.strip() for x in env("ONLY").split(",") if x.strip()}
     items = []
@@ -102,7 +105,6 @@ def main() -> None:
             print(f"— пост {p['id']}: пропущен (нет BOT_USERNAME, а в нём ссылка на бота)")
             continue
         items.append(p)
-    chat = resolve()
     print(f"Канал: «{chat['title']}» (id {chat['id']}). Постов: {len(items)}")
     if env("DRY_RUN") == "1":
         print("DRY_RUN — ничего не отправлено.")
@@ -122,11 +124,15 @@ def main() -> None:
             else:
                 msg = call("sendMessage", chat_id=chat["id"], text=render(p, bot), parse_mode="HTML",
                            link_preview_options='{"is_disabled": true}')
-            if p["id"] == "pin":
-                call("pinChatMessage", chat_id=chat["id"], message_id=msg["message_id"],
-                     disable_notification="true")
             done += 1
             print(f"✅ пост {p['id']} опубликован")
+            if p["id"] == "pin":
+                try:
+                    call("pinChatMessage", chat_id=chat["id"], message_id=msg["message_id"],
+                         disable_notification="true")
+                    print("📌 закреплён")
+                except Exception as e:
+                    print(f"⚠️ закрепить не вышло ({e}) — закрепите вручную")
         except Exception as e:
             print(f"⚠️ пост {p['id']}: {e}")
         time.sleep(4)

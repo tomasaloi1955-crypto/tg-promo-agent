@@ -3,8 +3,7 @@
   "via": "bot",
   "candidates": "",
   "mode": "now",
-  "bot_username": "",
-  "only": "",
-  "dry_run": false,
-  "bot": "neuropotok_sisters_bot"
+  "bot_username": "auto",
+  "only": "pin,12",
+  "dry_run": false
 }
