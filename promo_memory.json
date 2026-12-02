@@ -287,7 +287,7 @@
       "reason": "Gemini: conditional (условие: оплата/согласование) — В описании чата явно указан контакт для связи по вопросам рекламы, что подразумевает необходимость согласования или оплаты."
     },
     "@bizneskontakti": {
-      "date": "2026-11-14",
+      "date": "2026-12-02",
       "reason": "не та аудитория — Gemini недоступен (ClientError)."
     },
     "@vz_chatvz": {
@@ -439,7 +439,7 @@
       "reason": "не та аудитория — Gemini недоступен (ClientError)."
     },
     "@effstep_chat": {
-      "date": "2026-11-14",
+      "date": "2026-12-02",
       "reason": "не та аудитория — Gemini недоступен (ClientError)."
     },
     "@biznesrk2": {
@@ -588,6 +588,10 @@
     },
     "@english_chatting_ciub": {
       "date": "2026-11-29",
+      "reason": "не та аудитория — Gemini недоступен (ClientError)."
+    },
+    "@neuro_smoking": {
+      "date": "2026-12-02",
       "reason": "не та аудитория — Gemini недоступен (ClientError)."
     }
   },
