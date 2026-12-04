@@ -1,7 +1,7 @@
 {
- "next_new": 9,
+ "next_new": 10,
  "old_done": [],
- "last_kind": "word",
+ "last_kind": "new",
  "history": [
   {
    "date": "2026-11-03",
@@ -201,6 +201,16 @@
     "youtube": "⏭ пропущено: на YouTube «Arabic for everyone» ролик выложит автопостинг uroki (shorts2_daily) в свой день",
     "telegram": "✅ https://t.me/myarabicl/1139 (бот)",
     "telegram2": "✅ https://t.me/tamra_school/1500 (бот)",
+    "instagram": "⏭ пропущено: нет IG_USER_ID / IG_ACCESS_TOKEN"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "key": "dialog:9",
+   "results": {
+    "youtube": "⏭ пропущено: на YouTube «Arabic for everyone» ролик выложит автопостинг uroki (shorts2_daily) в свой день",
+    "telegram": "✅ https://t.me/myarabicl/1140 (бот)",
+    "telegram2": "⏭ пропущено: в Тамру ролики выходят по пн и чт",
     "instagram": "⏭ пропущено: нет IG_USER_ID / IG_ACCESS_TOKEN"
    }
   }
