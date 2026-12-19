@@ -571,8 +571,8 @@
       "reason": "не та аудитория — Gemini недоступен (ClientError)."
     },
     "@entchatinfo": {
-      "date": "2026-11-25",
-      "reason": "не та аудитория — Gemini недоступен (ClientError)."
+      "date": "2026-12-19",
+      "reason": "Gemini: not_allowed — В правилах чата указана тематика обсуждения задач и подготовки к ЕНТ, а реклама и сторонний самопиар не разрешены."
     },
     "@repetitor_repetitori": {
       "date": "2026-11-25",
